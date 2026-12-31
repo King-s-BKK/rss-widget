@@ -2,6 +2,6 @@
     display: none !important;
 }
 
-.timetable-day[data-date="2026-12-31"] {
+.timetable-day[data-date="2027-01-01"] {
     display: block !important;
 }
